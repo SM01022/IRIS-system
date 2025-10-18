@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    background: radial-gradient(#ffffff, #3e9cdb);
+}
+
+.Logo {
+    display: block;
+    margin: 0 auto 0;
+    height: 150px;
+    width: auto;
+}
+
+h1 {
+    color: #0b3f61;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #0b3f61;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+
+.form-signin {
+    background-color: #fff;
+    height: auto;
+    padding: 50px;
+    border: 1px solid #ccc;
+    border-radius: 24px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    max-width: 400px;
+    padding: 2rem;
+}
+
+.form-signin .form-floating:focus-within {
+    z-index: 2;
+}
+
+.form-signin input[type="email"] {
+    margin-bottom: -1px;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.form-signin input[type="password"] {
+    margin-bottom: 10px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+p {
+    margin-top: 10px;
+    text-align: center;
+    color: #6c757d;
+}
